@@ -11,7 +11,7 @@ A book nook: either [this one](https://www.amazon.co.uk/dp/B0GPW35QWT) or [this 
 
 #### Socks (I'm size 8)
 
- - [Some snowboarding one](https://eu.smartwool.com/en-gb/products/ski-midnight-ski-otc-socks-sw002152052?variant=58514901107013)
+ - [Some snowboarding ones](https://eu.smartwool.com/en-gb/products/ski-midnight-ski-otc-socks-sw002152052?variant=58514901107013)
  - Some nice thick wool ones for wearing boots with
  - Some nice everyday ones
 
